@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Blockchain Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>Farm Supply Chain Blockchain</h1>
+
+<div class="chain-container">
+
+{% for block in chain %}
+
+<div class="block">
+
+<h3>Block {{ block.index }}</h3>
+
+<p><b>Timestamp:</b> {{ block.timestamp }}</p>
+<p><b>Proof:</b> {{ block.proof }}</p>
+<p><b>Previous Hash:</b></p>
+
+<div class="hash">
+{{ block.previous_hash }}
+</div>
+
+<h4>Transactions</h4>
+
+{% for tx in block.transactions %}
+
+<div class="transaction">
+
+<p><b>Product:</b> {{ tx.product_id }}</p>
+<p><b>Actor:</b> {{ tx.actor }}</p>
+<p><b>Action:</b> {{ tx.action }}</p>
+<p><b>Location:</b> {{ tx.location }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

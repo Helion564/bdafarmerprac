@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Supply Chain Event</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Supply Chain Update</h2>
+
+<form method="POST">
+
+<label>Product ID</label>
+<input type="text" name="product_id">
+
+<label>Actor</label>
+<select name="actor">
+<option>Farmer</option>
+<option>Distributor</option>
+<option>Retailer</option>
+</select>
+
+<label>Action</label>
+<input type="text" name="action">
+
+<label>Location</label>
+<input type="text" name="location">
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
